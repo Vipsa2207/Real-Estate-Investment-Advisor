@@ -25,6 +25,8 @@
 
 > If the app shows a *"This app has gone to sleep"* message, click **"Yes, get this app back up!"** and wait about 30 seconds. Free Streamlit apps sleep when unused.
 
+![SqFt Signal dashboard](docs/dashboard.png)
+
 ---
 
 ## 🎯 Business Problem
@@ -36,7 +38,7 @@ Property investors in India face thousands of listings and very little clarity. 
 
 **SqFt Signal** answers both with a transparent, data-backed rule and a 5-year value estimate, built on an analysis of **250,000 listings across 20 states and 42 cities**.
 
-This project was completed as **Labmentix Project 7** (Business / Data Analyst internship).
+Project 7 of 8 · Built during my Data Analyst Internship at Labmentix (Aug–Nov 2026), Business / Data Analyst batch.
 
 ---
 
