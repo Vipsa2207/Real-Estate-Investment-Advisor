@@ -169,6 +169,9 @@ The notebook runs end-to-end in Google Colab with **Runtime → Run all** — th
 **Possible next steps:** location- and type-specific growth rates from real historical prices, RERA and crime data, and ML models (Random Forest / XGBoost with MLflow tracking) once real outcome data is available.
 
 ---
+## 🛠️ How I built it
+
+I used AI to help write the Python code. I framed the business questions, checked every figure against the data, and wrote the findings.
 
 ## 👩‍💻 Author
 
